@@ -1,9 +1,46 @@
 # Hi, I'm Akash Dutta 👋
 
+> Building projects, solving problems, and learning by shipping.
+
+![hero](https://www.gitskins.com/api/section/hero?username=Akash-dutta-001&theme=neon)
+
 **B.Tech Computer Science student at Adamas University (Class of 2028)**  
 Interested in software engineering, backend systems, full-stack development, and applied machine learning.
 
 I enjoy building practical applications and strengthening my problem-solving skills through data structures and algorithms.
+
+## University
+
+- **College:** Adamas University, Kolkata
+- **Degree:** B.Tech Computer Science and Engineering
+- **Graduating:** 2028
+
+## Tech Stack
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-0a0e1f?style=for-the-badge&logo=c&logoColor=00f6ff)
+![Python](https://img.shields.io/badge/Python-0a0e1f?style=for-the-badge&logo=python&logoColor=00f6ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0e1f?style=for-the-badge&logo=javascript&logoColor=00f6ff)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0e1f?style=for-the-badge&logo=typescript&logoColor=00f6ff)
+
+**Web & Backend**
+
+![React](https://img.shields.io/badge/React-0a0e1f?style=for-the-badge&logo=react&logoColor=00f6ff)
+![Node.js](https://img.shields.io/badge/Node.js-0a0e1f?style=for-the-badge&logo=nodedotjs&logoColor=00f6ff)
+![MongoDB](https://img.shields.io/badge/MongoDB-0a0e1f?style=for-the-badge&logo=mongodb&logoColor=00f6ff)
+![Redis](https://img.shields.io/badge/Redis-0a0e1f?style=for-the-badge&logo=redis&logoColor=00f6ff)
+![Docker](https://img.shields.io/badge/Docker-0a0e1f?style=for-the-badge&logo=docker&logoColor=00f6ff)
+
+**Core CS & Tools**
+
+![DSA](https://img.shields.io/badge/DSA-0a0e1f?style=for-the-badge&logo=leetcode&logoColor=b06cff)
+![Git](https://img.shields.io/badge/Git-0a0e1f?style=for-the-badge&logo=git&logoColor=b06cff)
+
+**Currently Exploring**
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0a0e1f?style=for-the-badge&logo=tensorflow&logoColor=7ec8ff)
+![NLP](https://img.shields.io/badge/NLP-0a0e1f?style=for-the-badge&logo=openai&logoColor=7ec8ff)
 
 ## Featured Projects
 
@@ -31,25 +68,19 @@ A Flask-based academic ML project that compares regression models on historical 
 ### [Competitive Programming](https://github.com/Akash-dutta-001/Competitive-programming)
 C implementations of data structures, algorithms, graph problems, and related programming exercises.
 
-## Technical Skills
-
-- **Languages:** Python, C, JavaScript, TypeScript
-- **Frontend:** React, Vite, HTML, CSS, Tailwind CSS
-- **Backend:** Node.js, Express.js, Flask, REST APIs
-- **Databases & queues:** MongoDB, Redis, BullMQ
-- **ML / data:** scikit-learn, regression, NLP fundamentals
-- **Tools:** Git, GitHub, Docker
-
 ## Currently Learning
 
 - Data structures and algorithms with Python
 - Semantic caching, embeddings, and applied NLP
 - Backend engineering, testing, and system design fundamentals
 
-## Education
+## GitHub Stats
 
-**B.Tech in Computer Science and Engineering**  
-Adamas University, Kolkata | Expected graduation: 2028
+![stats](https://www.gitskins.com/api/section/stats?username=Akash-dutta-001&theme=neon)
+
+## Contribution Heatmap
+
+![heatmap](https://www.gitskins.com/api/section/heatmap?username=Akash-dutta-001&theme=neon)
 
 ## Connect
 
